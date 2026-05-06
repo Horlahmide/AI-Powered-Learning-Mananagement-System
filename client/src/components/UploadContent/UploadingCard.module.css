@@ -1,0 +1,58 @@
+.uploadingCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-outline);
+  letter-spacing: 0.05em;
+  margin-bottom: var(--spacing-xl);
+}
+
+.fileRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-xs);
+}
+
+.filename {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--color-on-surface);
+}
+
+.percentage {
+  color: var(--color-primary);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.progressBarBg {
+  height: 4px;
+  background-color: #e2e8f0;
+  border-radius: var(--radius-full);
+  margin-bottom: var(--spacing-md);
+  overflow: hidden;
+}
+
+.progressBarFill {
+  height: 100%;
+  background-color: var(--color-primary);
+  border-radius: var(--radius-full);
+}
+
+.infoRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  color: var(--color-outline);
+  font-size: 0.75rem;
+}
+
+.infoRow span.material-symbols-rounded {
+  font-size: 16px;
+}

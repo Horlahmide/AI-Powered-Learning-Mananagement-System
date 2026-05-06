@@ -1,0 +1,67 @@
+.processingCard {
+  display: flex;
+  align-items: center;
+  padding: var(--spacing-md);
+  gap: var(--spacing-md);
+  position: relative;
+  overflow: hidden;
+  background-color: var(--color-surface);
+}
+
+.leftIndicator {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background-color: var(--color-primary);
+  border-radius: var(--radius-sm) 0 0 var(--radius-sm);
+}
+
+.iconWrapper {
+  background-color: #f1f5f9;
+  color: var(--color-on-surface-variant);
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-xs);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconWrapper span {
+  font-size: 16px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.filename {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-on-surface);
+}
+
+.statusText {
+  font-size: 0.7rem;
+  color: var(--color-primary);
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.spinner {
+  color: var(--color-primary);
+  animation: spin 2s linear infinite;
+  display: flex;
+}
+
+.spinner span {
+  font-size: 20px;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}

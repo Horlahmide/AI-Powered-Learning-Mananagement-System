@@ -1,0 +1,135 @@
+.navCard {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+  width: 100%;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md) var(--spacing-lg);
+  cursor: pointer;
+  width: 100%;
+}
+
+.headerContent {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.headerIcon {
+  font-size: 20px;
+  color: var(--color-outline);
+  display: none;
+}
+
+.cardTitle {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-outline);
+  letter-spacing: 0.05em;
+}
+
+.chevron {
+  font-size: 20px;
+  color: var(--color-outline);
+  display: none;
+  transition: transform 0.3s ease;
+}
+
+.rotated {
+  transform: rotate(180deg);
+}
+
+.collapsibleContent {
+  padding: 0 var(--spacing-lg) var(--spacing-lg);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--spacing-sm);
+}
+
+.navBtn {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: var(--radius-default);
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 1px solid var(--color-border);
+}
+
+.unanswered {
+  background-color: transparent;
+  color: var(--color-on-surface-variant);
+}
+
+.unanswered:hover {
+  background-color: var(--color-surface-container);
+}
+
+.answered {
+  background-color: var(--color-secondary);
+  color: white;
+  border-color: var(--color-secondary);
+}
+
+.answered:hover {
+  opacity: 0.9;
+}
+
+.current {
+  background-color: var(--color-on-surface);
+  color: var(--color-surface);
+  border-color: var(--color-on-surface);
+}
+
+@media (max-width: 768px) {
+  .navCard {
+    background-color: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+  }
+
+  .cardHeader {
+    padding: var(--spacing-md);
+  }
+
+  .headerIcon {
+    display: block;
+  }
+
+  .cardTitle {
+    color: var(--color-on-surface);
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: normal;
+  }
+
+  .chevron {
+    display: block;
+  }
+
+  .collapsibleContent {
+    display: none;
+    padding: 0 var(--spacing-md) var(--spacing-md);
+  }
+
+  .collapsibleContent.show {
+    display: block;
+  }
+
+  .grid {
+    grid-template-columns: repeat(8, 1fr); /* More columns on mobile as they are smaller */
+  }
+}

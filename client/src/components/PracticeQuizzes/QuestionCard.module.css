@@ -1,0 +1,288 @@
+.questionCard {
+  display: flex;
+  background-color: var(--color-surface-container-lowest);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-ambient);
+  overflow: hidden;
+  flex-direction: column;
+}
+
+.leftAccent {
+  width: 4px;
+  background-color: var(--color-secondary);
+  flex-shrink: 0;
+}
+
+.cardContent {
+  flex: 1;
+  padding: var(--spacing-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.mobileImageHeader {
+  display: none;
+}
+
+.desktopOnly {
+  display: block;
+}
+
+.mobileOnly {
+  display: none;
+}
+
+/* Top Row: Badges + Bookmark */
+.topRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.badges {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.topicBadge {
+  background-color: var(--color-secondary-container);
+  color: var(--color-on-secondary-container);
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  letter-spacing: 0.05em;
+}
+
+.idBadge {
+  background-color: var(--color-surface-container);
+  color: var(--color-outline);
+  font-size: 0.65rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  letter-spacing: 0.05em;
+}
+
+.bookmarkBtn {
+  color: var(--color-outline-variant);
+  display: flex;
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.bookmarkBtn:hover {
+  color: var(--color-on-surface);
+}
+
+.bookmarkBtn .material-symbols-rounded {
+  font-size: 22px;
+}
+
+/* Question Text */
+.questionText {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-on-surface);
+  line-height: 1.6;
+}
+
+/* Options */
+.optionsList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.optionItem {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md) var(--spacing-lg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: all 0.2s;
+  background-color: transparent;
+}
+
+.optionItem:hover {
+  background-color: var(--color-surface-container-low);
+  border-color: var(--color-outline-variant);
+}
+
+.optionItem.selected {
+  border-color: var(--color-on-surface);
+  border-width: 2px;
+  padding: calc(var(--spacing-md) - 1px) calc(var(--spacing-lg) - 1px);
+  background-color: #f1f5f9;
+}
+
+.optionLetter {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid var(--color-outline-variant);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-on-surface-variant);
+  flex-shrink: 0;
+  transition: all 0.2s;
+}
+
+.selectedLetter {
+  background-color: #000;
+  border-color: #000;
+  color: white;
+  border-radius: 8px; /* Boxy look for mobile selected letter */
+}
+
+.optionText {
+  font-size: 0.95rem;
+  color: var(--color-on-surface-variant);
+  line-height: 1.5;
+}
+
+.selected .optionText {
+  color: var(--color-on-surface);
+  font-weight: 700;
+}
+
+/* Bottom Actions */
+.bottomActions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: var(--spacing-md);
+  border-top: 1px solid var(--color-border);
+}
+
+.hintBtn {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-outline);
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.hintBtn:hover {
+  color: var(--color-on-surface);
+}
+
+.hintBtn .material-symbols-rounded {
+  font-size: 18px;
+  color: var(--color-warning);
+}
+
+.rightActions {
+  display: flex;
+  gap: var(--spacing-md);
+}
+
+.skipBtn {
+  padding: 10px 24px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-default);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-on-surface);
+  background-color: transparent;
+  transition: background-color 0.2s;
+}
+
+.skipBtn:hover {
+  background-color: var(--color-surface-container);
+}
+
+.submitBtn {
+  padding: 10px 24px;
+  background-color: var(--color-on-surface);
+  color: var(--color-surface);
+  border-radius: var(--radius-default);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.submitBtn:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .desktopOnly {
+    display: none !important;
+  }
+
+  .mobileOnly {
+    display: block;
+  }
+
+  .questionCard {
+    border: none;
+    box-shadow: none;
+    background-color: #fff;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    padding: 0;
+    margin-bottom: var(--spacing-md);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  }
+
+  .mobileImageHeader {
+    display: block;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+  }
+
+  .mobileImageHeader img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .cardContent {
+    padding: var(--spacing-lg);
+    gap: var(--spacing-md);
+  }
+
+  .topicBadge {
+    background-color: #e0e7ff;
+    color: #4338ca;
+    border-radius: var(--radius-sm);
+    padding: 4px 8px;
+    font-size: 0.65rem;
+  }
+
+  .questionText {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: var(--spacing-xs);
+  }
+
+  .optionItem {
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md);
+  }
+
+  .optionItem.selected {
+    background-color: #f1f5f9;
+    border-color: #000;
+  }
+
+  .selectedLetter {
+    border-radius: 8px;
+  }
+
+  .selected .optionText {
+    font-weight: 600;
+  }
+}

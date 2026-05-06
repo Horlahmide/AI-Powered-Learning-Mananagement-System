@@ -1,0 +1,54 @@
+.explanationCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.iconWrapper {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--color-secondary-container);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.iconWrapper span {
+  font-size: 18px;
+  color: var(--color-on-secondary-container);
+}
+
+.correctLabel {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-secondary);
+}
+
+.explanationText {
+  font-size: 0.95rem;
+  color: var(--color-on-surface-variant);
+  line-height: 1.6;
+}
+
+.tags {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.tag {
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  letter-spacing: 0.05em;
+  background-color: var(--color-secondary-container);
+  color: var(--color-on-secondary-container);
+}

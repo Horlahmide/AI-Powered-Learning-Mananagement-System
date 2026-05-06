@@ -1,0 +1,40 @@
+.masteryCard {
+  display: flex;
+  flex-direction: column;
+}
+
+.masteryHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+.masteryHeader h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.dateFilter {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  font-size: 0.8rem;
+  color: var(--color-on-surface-variant);
+  background-color: var(--color-surface-container);
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.dateFilter .material-symbols-rounded {
+  font-size: 16px;
+}
+
+.chartContainer {
+  flex: 1;
+  min-height: 150px;
+  width: 100%;
+}

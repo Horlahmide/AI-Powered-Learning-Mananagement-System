@@ -1,0 +1,194 @@
+.tableContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.tableHeaderSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-xs);
+}
+
+.tableHeaderSection h2 {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--color-on-surface);
+}
+
+.viewAll {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.tableCard {
+  padding: 0;
+  overflow: hidden;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: var(--spacing-lg) var(--spacing-xl);
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table th {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-outline);
+  background-color: var(--color-surface);
+}
+
+.table td {
+  background-color: var(--color-surface-container-lowest);
+}
+
+.fileNameCell {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--color-on-surface);
+}
+
+.fileNameCell span.material-symbols-rounded {
+  color: var(--color-outline);
+  font-size: 20px;
+}
+
+.badge {
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  letter-spacing: 0.05em;
+}
+
+.badgeDoc {
+  background-color: #f1f5f9;
+  color: #475569;
+}
+
+.badgeText {
+  background-color: #ffedd5;
+  color: #ea580c;
+}
+
+.badgeDataset {
+  background-color: #f1f5f9;
+  color: #475569;
+}
+
+.dateCell {
+  font-size: 0.85rem;
+  color: var(--color-outline);
+}
+
+.actionColumn {
+  width: 100px;
+}
+
+.desktopOnly {
+  display: block;
+}
+
+.mobileCardsList {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .desktopOnly {
+    display: none !important;
+  }
+
+  .mobileCardsList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+
+  .mobileCard {
+    display: flex;
+    align-items: center;
+    background-color: var(--color-surface);
+    border: 1px solid #e2e8f0;
+    border-radius: var(--radius-md);
+    padding: var(--spacing-lg);
+    gap: var(--spacing-md);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+  }
+
+  .mobileIconWrapper {
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .mobileIconWrapper span {
+    font-size: 22px;
+  }
+
+  .mobileCardContent {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .mobileCardTitle {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--color-on-surface);
+    margin-bottom: 6px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .mobileCardMeta {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+  }
+
+  .mobileBadge {
+    display: inline-block;
+    padding: 5px;
+    border-radius: var(--radius-sm);
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+  }
+
+  .mobileSizeTime {
+    font-size: 0.75rem;
+    color: var(--color-outline);
+  }
+
+  .mobileMoreBtn {
+    background: transparent;
+    border: none;
+    color: var(--color-outline);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px;
+    cursor: pointer;
+  }
+}

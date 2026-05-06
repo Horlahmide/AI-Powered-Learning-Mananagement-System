@@ -1,0 +1,88 @@
+.statCard {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.mobileIcon {
+  display: none;
+}
+
+.statContent {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.statValue {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--color-on-surface);
+  margin-top: var(--spacing-xs);
+  margin-bottom: var(--spacing-sm);
+  letter-spacing: -0.01em;
+}
+
+.statFooter {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  font-size: 0.8rem;
+  margin-top: auto;
+}
+
+.trendIcon {
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .statCard {
+    gap: var(--spacing-sm);
+  }
+  
+  .cardTitle {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  
+  .mobileIcon {
+    display: block;
+    font-size: 16px;
+    color: var(--color-on-surface);
+  }
+
+  .statContent {
+    flex-direction: row;
+    align-items: baseline;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+  }
+
+  .statValue {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 0;
+  }
+
+  .statFooter {
+    font-weight: 600;
+    margin-top: 0;
+  }
+
+  .trendIcon {
+    display: none;
+  }
+}
+
+.trendUp {
+  color: var(--color-success);
+}
+
+.trendDown {
+  color: var(--color-error);
+}
+
+.subtextOnly {
+  color: var(--color-outline);
+}

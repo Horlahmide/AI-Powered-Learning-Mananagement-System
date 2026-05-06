@@ -1,0 +1,191 @@
+.settingsRow {
+  display: flex;
+  gap: var(--spacing-lg);
+  align-items: stretch;
+}
+
+.settingsCard {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.settingsTitle {
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+.controls {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--spacing-xl);
+}
+
+.controlGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.controlLabel {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--color-outline);
+  letter-spacing: 0.05em;
+}
+
+.pillGroup {
+  display: flex;
+  gap: 0;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-default);
+  overflow: hidden;
+}
+
+.pill {
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-on-surface-variant);
+  background-color: transparent;
+  border: none;
+  border-right: 1px solid var(--color-border);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.pill:last-child {
+  border-right: none;
+}
+
+.pill:hover {
+  background-color: var(--color-surface-container);
+}
+
+.pill.active {
+  background-color: var(--color-on-surface);
+  color: var(--color-surface);
+}
+
+.dropdownBtn {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: 8px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-default);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-on-surface);
+  background-color: transparent;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.dropdownBtn:hover {
+  background-color: var(--color-surface-container);
+}
+
+.dropdownBtn .material-symbols-rounded {
+  font-size: 18px;
+  color: var(--color-outline);
+}
+
+.modeBtn {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: 8px 14px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-on-surface-variant);
+  background-color: transparent;
+  border: none;
+  border-right: 1px solid var(--color-border);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.modeBtn:last-child {
+  border-right: none;
+}
+
+.modeBtn:hover {
+  background-color: var(--color-surface-container);
+}
+
+.modeBtn.active {
+  color: var(--color-on-surface);
+}
+
+.modeBtn .material-symbols-rounded {
+  font-size: 18px;
+}
+
+/* Exam Simulation Card */
+.examCard {
+  width: 280px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  align-items: flex-start;
+}
+
+.examToggleRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  width: 100%;
+}
+
+.timerIcon {
+  color: var(--color-secondary);
+  font-size: 20px;
+}
+
+.examLabel {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-on-surface);
+  flex: 1;
+}
+
+.toggle {
+  width: 44px;
+  height: 24px;
+  background-color: var(--color-secondary);
+  border-radius: var(--radius-full);
+  padding: 2px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.toggleThumb {
+  width: 20px;
+  height: 20px;
+  background-color: white;
+  border-radius: 50%;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+.timerDisplay {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-outline);
+  letter-spacing: 0.05em;
+  text-align: center;
+  width: 100%;
+}
+
+.timerValue {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-on-surface);
+  letter-spacing: 0.02em;
+}

@@ -1,0 +1,133 @@
+.focusAreas {
+  display: flex;
+  flex-direction: column;
+}
+
+.iconWarning {
+  color: var(--color-error);
+  font-size: 24px;
+}
+
+.focusList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+}
+.cardHeaderFlex h2 {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  column-gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+.focusItem {
+  background-color: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+}
+
+.danger {
+  background-color: #fff1f2;
+  border-color: #fecdd3;
+}
+
+.warning {
+  background-color: #fffbeb;
+  border-color: #fde68a;
+}
+
+.focusTopicRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-sm);
+}
+
+.topicName {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-on-surface);
+}
+
+.danger .topicName,
+.danger .topicScore {
+  color: #be123c;
+}
+
+.warning .topicName,
+.warning .topicScore {
+  color: #b45309;
+}
+
+.topicScore {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.focusProgressBg {
+  height: 6px;
+  background-color: var(--color-outline-variant);
+  border-radius: var(--radius-full);
+  margin-bottom: var(--spacing-sm);
+  overflow: hidden;
+}
+
+.danger .focusProgressBg {
+  background-color: #fecdd3;
+}
+
+.warning .focusProgressBg {
+  background-color: #fde68a;
+}
+
+.focusProgressFill {
+  height: 100%;
+  border-radius: var(--radius-full);
+}
+
+.danger .focusProgressFill {
+  background-color: #e11d48;
+}
+
+.warning .focusProgressFill {
+  background-color: #d97706;
+}
+
+.focusRecommendation {
+  font-size: 0.75rem;
+}
+
+.danger .focusRecommendation {
+  color: #f43f5e;
+}
+
+.warning .focusRecommendation {
+  color: #d97706;
+}
+
+.btnOutline {
+  border: 1px solid var(--color-border);
+  background-color: transparent;
+  color: var(--color-on-surface-variant);
+  padding: 12px;
+  border-radius: var(--radius-default);
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  transition: all 0.2s;
+}
+
+.btnOutline:hover {
+  background-color: var(--color-surface-container);
+  color: var(--color-on-surface);
+}
+
+.mtAuto {
+  margin-top: auto;
+}
+
+.fullWidth {
+  width: 100%;
+}

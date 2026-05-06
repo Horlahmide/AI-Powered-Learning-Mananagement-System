@@ -1,0 +1,125 @@
+.quizContainer {
+  padding: var(--spacing-xl) var(--spacing-xxl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  max-width: 1600px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.mobileHeader {
+  display: none;
+}
+
+.desktopOnly {
+  display: block;
+}
+
+.mainGrid {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: var(--spacing-lg);
+  align-items: start;
+}
+
+.leftColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  min-width: 0;
+}
+
+.rightColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.mobileActionBar {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .quizContainer {
+    padding: var(--spacing-lg) var(--spacing-md);
+    gap: var(--spacing-md);
+    padding-bottom: 100px; /* Space for the sticky bottom bar */
+  }
+
+  .mobileHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--color-on-surface);
+    margin-bottom: var(--spacing-sm);
+  }
+
+  .headerLeft {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+  }
+
+  .headerLeft h2 {
+    font-size: 1.1rem;
+    font-weight: 700;
+  }
+
+  .desktopOnly {
+    display: none !important;
+  }
+
+  .mainGrid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+
+  .leftColumn, .rightColumn {
+    gap: var(--spacing-md);
+    width: 100%;
+  }
+
+  .mobileActionBar {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: var(--color-surface);
+    padding: var(--spacing-md);
+    border-top: 1px solid var(--color-border);
+    gap: var(--spacing-md);
+    z-index: 100;
+  }
+
+  .mobileSkipBtn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-xs);
+    background-color: transparent;
+    border: 1px solid var(--color-border);
+    color: var(--color-on-surface);
+    border-radius: var(--radius-md);
+    padding: 12px;
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+
+  .mobileSubmitBtn {
+    flex: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-xs);
+    background-color: #000;
+    color: #fff;
+    border-radius: var(--radius-md);
+    padding: 12px;
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+}

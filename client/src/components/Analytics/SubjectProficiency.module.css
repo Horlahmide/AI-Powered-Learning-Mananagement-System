@@ -1,0 +1,56 @@
+.proficiencyCard {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.rowsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-md);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+}
+
+.subjectName {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-outline);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  width: 80px;
+}
+
+.blocksContainer {
+  flex: 1;
+  display: flex;
+  gap: 2px;
+  height: 24px;
+}
+
+.block {
+  flex: 1;
+}
+
+.blocksContainer .block:first-child {
+  border-top-left-radius: 2px;
+  border-bottom-left-radius: 2px;
+}
+
+.blocksContainer .block:last-child {
+  border-top-right-radius: 2px;
+  border-bottom-right-radius: 2px;
+}
+
+.levelLabel {
+  font-size: 0.875rem;
+  font-weight: 700;
+  width: 60px;
+  text-align: right;
+}

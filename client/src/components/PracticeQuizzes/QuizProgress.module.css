@@ -1,0 +1,177 @@
+.progressSection {
+  display: flex;
+  background-color: var(--color-surface-container-lowest);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-ambient);
+  overflow: hidden;
+}
+
+.leftAccent {
+  width: 4px;
+  background-color: var(--color-secondary);
+  flex-shrink: 0;
+}
+
+.progressContent {
+  flex: 1;
+  padding: var(--spacing-md) var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.progressHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.questionLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-outline);
+  letter-spacing: 0.05em;
+}
+
+.progressRight {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.percentLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-outline);
+  letter-spacing: 0.05em;
+}
+
+.actionBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.checkIcon {
+  font-size: 24px;
+  color: var(--color-secondary);
+}
+
+.closeIcon {
+  font-size: 24px;
+  color: var(--color-error);
+}
+
+.progressBarBg {
+  height: 4px;
+  background-color: var(--color-outline-variant);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.progressBarFill {
+  height: 100%;
+  background-color: var(--color-secondary);
+  border-radius: var(--radius-full);
+  transition: width 0.3s ease;
+}
+
+.desktopOnly {
+  display: block;
+}
+
+.mobileOnly {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .desktopOnly {
+    display: none !important;
+  }
+
+  .mobileOnly {
+    display: flex;
+  }
+
+  .mobileProgressSection {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    width: 100%;
+  }
+
+  .mobileProgressHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-xs);
+  }
+
+  .mobileSessionLabel {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--color-on-surface);
+  }
+
+  .mobilePercentLabel {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--color-outline);
+  }
+
+  .mobileProgressBarFill {
+    background-color: #d8e5ff; /* Lighter blue for mobile progress bar based on mockup */
+  }
+
+  .progressBarBg {
+    height: 8px; /* Slightly thicker on mobile */
+    background-color: #e2e8f0;
+    margin-bottom: var(--spacing-lg);
+  }
+
+  .mobileSessionTitle {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--color-on-surface);
+    margin-bottom: var(--spacing-md);
+  }
+
+  .mobileStatsBox {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-sm) var(--spacing-md);
+    box-shadow: 0 1px 2px rgba(0,0,0,0.02);
+  }
+
+  .mobileStatItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    flex: 1;
+  }
+
+  .mobileStatLabel {
+    font-size: 0.6rem;
+    font-weight: 700;
+    color: var(--color-outline);
+    letter-spacing: 0.05em;
+  }
+
+  .mobileStatValue {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--color-on-surface);
+  }
+
+  .mobileStatDivider {
+    width: 1px;
+    height: 24px;
+    background-color: var(--color-border);
+  }
+}

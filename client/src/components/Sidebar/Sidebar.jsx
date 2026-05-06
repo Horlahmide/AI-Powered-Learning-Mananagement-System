@@ -1,0 +1,76 @@
+import React from "react";
+import styles from "./Sidebar.module.css";
+
+const navItems = [
+  { name: "Dashboard", icon: "grid_view" },
+  { name: "Upload Content", icon: "cloud_upload" },
+  { name: "Results Viewer", icon: "auto_awesome" },
+  { name: "Practice Quizzes", icon: "quiz" },
+  { name: "History Vault", icon: "history" },
+  { name: "Analytics", icon: "bar_chart", active: true },
+];
+
+const Sidebar = () => {
+  return (
+    <aside className={styles.sidebar}>
+      <div className={styles.sidebarHeader}>
+        <div className={styles.logoBox}>
+          <span
+            className="material-symbols-rounded filled"
+            style={{ color: "white" }}
+          >
+            auto_awesome
+          </span>
+        </div>
+        <div className={styles.logoText}>
+          <h2>StudyAI</h2>
+        </div>
+      </div>
+
+      <div className={styles.menuSection}>
+        <span className={styles.sectionTitle}>MAIN MENU</span>
+        <nav className={styles.sidebarNav}>
+          <ul>
+            {navItems.map((item) => (
+              <li
+                key={item.name}
+                className={`${styles.navItem} ${item.active ? styles.active : ""}`}
+              >
+                <span className={`material-symbols-rounded ${styles.icon}`}>
+                  {item.icon}
+                </span>
+                <span className={styles.label}>{item.name}</span>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+
+      <div className={styles.sidebarFooter}>
+        <button
+          className={`${styles.btnPrimary} ${styles.fullWidth} ${styles.sessionBtn}`}
+        >
+          <span className="material-symbols-rounded">add</span>
+          New Study Session
+        </button>
+
+        <ul className={styles.footerLinks}>
+          <li className={styles.navItem}>
+            <span className={`material-symbols-rounded ${styles.icon}`}>
+              settings
+            </span>
+            <span className={styles.label}>Settings</span>
+          </li>
+          <li className={styles.navItem}>
+            <span className={`material-symbols-rounded ${styles.icon}`}>
+              help
+            </span>
+            <span className={styles.label}>Support</span>
+          </li>
+        </ul>
+      </div>
+    </aside>
+  );
+};
+
+export default Sidebar;

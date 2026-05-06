@@ -1,0 +1,62 @@
+.dashboardContent {
+  padding: var(--spacing-xl) var(--spacing-xxl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+  max-width: var(--spacing-container-max);
+  margin: 0 auto;
+  width: 100%;
+}
+
+.dashboardGridTop {
+  display: grid;
+  grid-template-columns: 240px 1fr 240px;
+  gap: var(--spacing-lg);
+}
+
+.statCardsColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.dashboardGridBottom {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: var(--spacing-lg);
+}
+
+.focusColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+@media (max-width: 768px) {
+  .dashboardContent {
+    padding: var(--spacing-md);
+  }
+
+  .dashboardGridTop {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Select direct children based on their order in the DOM */
+  .dashboardGridTop > :nth-child(1) { order: 1; } /* StreakCard */
+  .dashboardGridTop > :nth-child(3) { order: 2; } /* statCardsColumn */
+  .dashboardGridTop > :nth-child(2) { order: 3; } /* WeeklyMasteryChart */
+
+  .statCardsColumn {
+    flex-direction: row;
+  }
+  
+  .statCardsColumn > * {
+    flex: 1;
+  }
+
+  .dashboardGridBottom {
+    display: flex;
+    flex-direction: column;
+  }
+}

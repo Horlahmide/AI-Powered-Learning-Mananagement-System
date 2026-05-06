@@ -1,0 +1,173 @@
+.recentMaterialsContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.cardHeaderFlex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+.cardHeaderFlex h2 {
+  font-size: 1.35rem;
+  letter-spacing: -0.01em;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  color: var(--color-on-surface);
+}
+
+.viewAll {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-secondary);
+}
+
+/* --- Desktop Layout --- */
+.materialsList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.desktopLayout {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-sm) 0;
+}
+
+.materialIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.materialIcon .material-symbols-rounded {
+  font-size: 22px;
+}
+
+.materialInfo {
+  flex: 1;
+}
+
+.materialInfo h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-on-surface);
+  margin-bottom: 2px;
+}
+
+.materialInfo p {
+  font-size: 0.8rem;
+  color: var(--color-outline);
+}
+
+.materialStatus {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  letter-spacing: 0.05em;
+}
+
+.processing {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.ready {
+  background-color: var(--color-secondary-container);
+  color: var(--color-on-secondary-container);
+}
+
+/* --- Mobile Layout --- */
+.materialsListMobile {
+  display: none;
+}
+
+.materialItemMobile {
+  min-width: 240px;
+  max-width: 240px;
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 120px;
+  overflow: hidden;
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.materialInfoMobile {
+  padding: var(--spacing-md);
+}
+
+.materialInfoMobile h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-on-surface);
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.materialInfoMobile p {
+  font-size: 0.8rem;
+  color: var(--color-outline);
+}
+
+@media (max-width: 768px) {
+  .recentMaterialsContainer {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .cardHeaderFlex {
+    margin-bottom: var(--spacing-md);
+  }
+
+  .cardHeaderFlex h2 {
+    font-size: 1.1rem;
+    font-weight: 700;
+  }
+
+  .materialsList {
+    display: none; /* Hide desktop list */
+  }
+
+  .materialsListMobile {
+    display: flex;
+    flex-direction: row;
+    gap: var(--spacing-md);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: var(--spacing-sm);
+    margin: 0 calc(var(--spacing-md) * -1); 
+    padding: 0 var(--spacing-md) var(--spacing-sm) var(--spacing-md);
+    -ms-overflow-style: none;  
+    scrollbar-width: none;  
+  }
+  
+  .materialsListMobile::-webkit-scrollbar {
+    display: none;
+  }
+}

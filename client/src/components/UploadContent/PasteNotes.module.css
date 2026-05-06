@@ -1,0 +1,148 @@
+.pasteNotesWrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.mobileSectionHeader {
+  display: none;
+}
+
+.pasteNotesCard {
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-md);
+}
+
+.header h3 {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--color-on-surface);
+}
+
+.header span {
+  color: var(--color-outline);
+  font-size: 20px;
+}
+
+.textarea {
+  flex: 1;
+  background-color: #f8fafc;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  padding: var(--spacing-md);
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: var(--color-on-surface);
+  resize: none;
+  min-height: 140px;
+  margin-bottom: var(--spacing-md);
+  transition: border-color 0.2s;
+}
+
+.textarea::placeholder {
+  color: var(--color-outline);
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: var(--color-outline-variant);
+}
+
+.mobileDivider {
+  display: none;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.analyzeBtn {
+  background-color: var(--color-on-surface);
+  color: var(--color-surface);
+  padding: 10px 20px;
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  font-size: 0.85rem;
+  transition: opacity 0.2s;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.analyzeBtn:hover {
+  opacity: 0.9;
+}
+
+.btnIcon {
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .pasteNotesWrapper {
+    gap: var(--spacing-sm);
+  }
+
+  .mobileSectionHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 4px;
+  }
+
+  .mobileSectionHeader h2 {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--color-on-surface);
+  }
+
+  .mobileSectionHeader span {
+    font-size: 18px;
+    color: var(--color-outline);
+  }
+
+  .pasteNotesCard {
+    background-color: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md);
+    box-shadow: none;
+  }
+
+  .header {
+    display: none;
+  }
+
+  .textarea {
+    background-color: transparent;
+    padding: 0;
+    min-height: 120px;
+    margin-bottom: var(--spacing-lg);
+  }
+
+  .mobileDivider {
+    display: block;
+    height: 1px;
+    background-color: #e2e8f0;
+    margin-bottom: var(--spacing-md);
+  }
+
+  .actions {
+    justify-content: flex-end;
+  }
+
+  .analyzeBtn {
+    background-color: #0d7f78; /* Teal color from mockup */
+    color: #fff;
+    border-radius: var(--radius-md);
+    padding: 12px 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+}

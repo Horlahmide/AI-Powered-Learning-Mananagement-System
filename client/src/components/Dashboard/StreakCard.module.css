@@ -1,0 +1,110 @@
+.streakCard {
+  display: flex;
+  flex-direction: column;
+}
+
+.mobileOnly {
+  display: none;
+}
+
+.desktopOnly {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* --- Desktop Styles --- */
+.streakValue {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: var(--color-on-surface);
+  margin-top: var(--spacing-sm);
+  margin-bottom: var(--spacing-xl);
+  letter-spacing: -0.01em;
+}
+
+.streakProgress {
+  display: flex;
+  gap: 6px;
+  margin-bottom: var(--spacing-lg);
+  flex: 1;
+  align-items: flex-end;
+}
+
+.progressSegment {
+  height: 6px;
+  flex: 1;
+  background-color: var(--color-outline-variant);
+  border-radius: var(--radius-sm);
+}
+
+.progressSegment.active {
+  background-color: var(--color-secondary);
+}
+
+.streakSubtextDesktop {
+  font-size: 0.8rem;
+  color: var(--color-outline);
+}
+
+/* --- Mobile Styles --- */
+.streakHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.streakTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-on-background);
+}
+
+.streakSubtextMobile {
+  font-size: 0.85rem;
+  color: var(--color-outline);
+  line-height: 1.4;
+  margin-bottom: var(--spacing-sm);
+}
+
+.progressBar {
+  width: 100%;
+  height: 6px;
+  background-color: var(--color-surface-container-high);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  margin-bottom: var(--spacing-sm);
+}
+
+.progressFill {
+  height: 100%;
+  background-color: var(--color-secondary);
+  border-radius: var(--radius-full);
+}
+
+.btnHistory {
+  width: 100%;
+  background-color: var(--color-surface-container-high);
+  color: var(--color-on-surface);
+  padding: 10px;
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.btnHistory:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .desktopOnly {
+    display: none;
+  }
+  
+  .mobileOnly {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+  }
+}

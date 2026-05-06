@@ -1,0 +1,38 @@
+.aiSuggestion {
+  background-color: var(--color-primary-container);
+  color: var(--color-on-primary);
+  position: relative;
+  overflow: hidden;
+  border: none;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+}
+
+.aiLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--color-inverse-primary);
+  margin-bottom: var(--spacing-sm);
+}
+
+.aiSuggestion p {
+  font-size: 1.05rem;
+  line-height: 1.5;
+  font-weight: 500;
+  position: relative;
+  z-index: 2;
+}
+
+.bgIcon {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  opacity: 0.1;
+  z-index: 1;
+}
+
+.bgIcon span {
+  font-size: 120px;
+}

@@ -1,0 +1,181 @@
+.performanceCard {
+  display: flex;
+  flex-direction: column;
+  padding: 0; /* Removing padding as header will have its own */
+  overflow: hidden;
+  width: 100%;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md) var(--spacing-lg);
+  cursor: pointer;
+  width: 100%;
+}
+
+.headerContent {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.headerIcon {
+  font-size: 20px;
+  color: var(--color-outline);
+  display: none; /* Only show on mobile */
+}
+
+.cardTitle {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-outline);
+  letter-spacing: 0.05em;
+}
+
+.chevron {
+  font-size: 20px;
+  color: var(--color-outline);
+  display: none; /* Only show on mobile */
+  transition: transform 0.3s ease;
+}
+
+.rotated {
+  transform: rotate(180deg);
+}
+
+.collapsibleContent {
+  padding: 0 var(--spacing-lg) var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.statsRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.questionCount {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+
+.bigNumber {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--color-on-surface);
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+.totalNumber {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--color-outline);
+}
+
+.countLabel {
+  width: 100%;
+  font-size: 0.8rem;
+  color: var(--color-outline);
+  margin-top: var(--spacing-xs);
+}
+
+.circleWrapper {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.circleSvg {
+  width: 100%;
+  height: 100%;
+}
+
+.circleLabel {
+  position: absolute;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--color-secondary);
+}
+
+.metricsRow {
+  display: flex;
+  align-items: center;
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--spacing-md);
+}
+
+.metric {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  text-align: center;
+}
+
+.metricLabel {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--color-outline);
+  letter-spacing: 0.05em;
+}
+
+.metricValue {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-on-surface);
+}
+
+.metricDivider {
+  width: 1px;
+  height: 36px;
+  background-color: var(--color-border);
+}
+
+@media (max-width: 768px) {
+  .performanceCard {
+    width: 100%;
+    height: auto;
+    background-color: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+  }
+
+  .cardHeader {
+    width: 100%;
+    height: auto;
+    padding: var(--spacing-md);
+  }
+
+  .headerIcon {
+    display: block;
+  }
+
+  .cardTitle {
+    color: var(--color-on-surface);
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: normal;
+  }
+
+  .chevron {
+    display: block;
+  }
+
+  .collapsibleContent {
+    display: none;
+    padding: 0 var(--spacing-md) var(--spacing-md);
+  }
+
+  .collapsibleContent.show {
+    display: flex;
+  }
+}

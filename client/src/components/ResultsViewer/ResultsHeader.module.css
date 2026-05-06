@@ -1,0 +1,94 @@
+.headerSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-xl);
+}
+
+.titleArea {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  min-width: 0;
+  flex: 1;
+}
+
+.metaInfo {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.badge {
+  background-color: var(--color-primary-container);
+  color: var(--color-on-primary-container);
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.timestamp {
+  font-size: 0.8rem;
+  color: var(--color-outline);
+}
+
+.titleArea h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--color-on-surface);
+  margin: 0;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.actions {
+  display: flex;
+  gap: var(--spacing-md);
+  flex-shrink: 0;
+}
+
+.btnOutline {
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  cursor: pointer;
+  transition: background-color 0.2s;
+  box-shadow: var(--shadow-ambient);
+}
+
+.btnOutline:hover {
+  background-color: var(--color-surface-container);
+}
+
+.btnPrimary {
+  background-color: var(--color-on-surface);
+  color: var(--color-surface);
+  border: none;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btnPrimary:hover {
+  opacity: 0.9;
+}
+
+.actions span.material-symbols-rounded {
+  font-size: 18px;
+}

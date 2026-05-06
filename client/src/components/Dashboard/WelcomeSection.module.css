@@ -1,0 +1,73 @@
+.welcomeSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.welcomeText h1 {
+  font-size: 2.2rem;
+  margin-bottom: var(--spacing-xs);
+  color: var(--color-on-surface);
+  letter-spacing: -0.02em;
+}
+
+.welcomeText p {
+  color: var(--color-outline);
+  font-size: 1.05rem;
+}
+
+.welcomeActions {
+  display: flex;
+  gap: var(--spacing-md);
+}
+
+.welcomeActions .btnSecondary {
+  border: 1px solid var(--color-border);
+  color: var(--color-on-surface);
+  background-color: var(--color-surface-container-lowest);
+  padding: 10px 18px;
+  border-radius: var(--radius-default);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  transition: background-color 0.2s;
+  box-shadow: var(--shadow-ambient);
+}
+
+.welcomeActions .btnSecondary:hover {
+  background-color: var(--color-surface-container);
+}
+
+.welcomeActions .btnSecondary .icon {
+  font-size: 20px;
+}
+
+.welcomeActions .btnPrimary {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  padding: 10px 18px;
+  border-radius: var(--radius-default);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-xs);
+  transition: opacity 0.2s;
+  font-weight: 500;
+}
+
+.welcomeActions .btnPrimary:hover {
+  opacity: 0.9;
+}
+
+.welcomeActions .btnPrimary .icon {
+  font-size: 20px;
+}
+
+@media (max-width: 768px) {
+  .welcomeSection {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-lg);
+  }
+}
