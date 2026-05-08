@@ -1,13 +1,13 @@
-import { useState } from 'react';
+import { NavLink } from 'react-router-dom';
 import styles from './MobileDrawer.module.css';
 
 const navItems = [
-  { name: 'Dashboard', icon: 'grid_view', active: false },
-  { name: 'Upload Content', icon: 'cloud_upload', active: false },
-  { name: 'Results Viewer', icon: 'auto_awesome', active: false },
-  { name: 'Practice Quizzes', icon: 'quiz', active: false },
-  { name: 'History Vault', icon: 'history', active: false },
-  { name: 'Analytics', icon: 'bar_chart', active: true },
+  { name: 'Dashboard', icon: 'grid_view', path: '/' },
+  { name: 'Upload Content', icon: 'cloud_upload', path: '/upload' },
+  { name: 'Results Viewer', icon: 'auto_awesome', path: '/results' },
+  { name: 'Practice Quizzes', icon: 'quiz', path: '/practice' },
+  { name: 'History Vault', icon: 'history', path: '/history' },
+  { name: 'Analytics', icon: 'bar_chart', path: '/analytics' },
 ];
 
 const MobileDrawer = ({ isOpen, onClose }) => {
@@ -31,13 +31,17 @@ const MobileDrawer = ({ isOpen, onClose }) => {
           <span className={styles.sectionTitle}>MAIN MENU</span>
           <ul>
             {navItems.map((item) => (
-              <li
-                key={item.name}
-                className={`${styles.navItem} ${item.active ? styles.active : ''}`}
-                onClick={onClose}
-              >
-                <span className="material-symbols-rounded">{item.icon}</span>
-                <span className={styles.label}>{item.name}</span>
+              <li key={item.name}>
+                <NavLink 
+                  to={item.path} 
+                  onClick={onClose}
+                  className={({ isActive }) => 
+                    `${styles.navItem} ${isActive ? styles.active : ''}`
+                  }
+                >
+                  <span className="material-symbols-rounded">{item.icon}</span>
+                  <span className={styles.label}>{item.name}</span>
+                </NavLink>
               </li>
             ))}
           </ul>

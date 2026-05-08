@@ -16,15 +16,33 @@ const ActivityIntensity = () => {
   };
 
   const blocks = [
-    1, 3, 4, 0, 2, 4, 1, 3, 3, 4, 0, 1
+    1, 3, 4, 0, 2, 4, 1, 3, 3, 4, 0, 1, 2, 4, 0, 1, 3, 2, 0, 4, 1, 3, 2, 0,
+    0, 1, 2, 3, 4, 1, 2, 0, 3, 4, 1, 2, 3, 0, 4, 1, 2, 3, 4, 0, 1, 2, 3, 4,
+    4, 3, 2, 1, 0, 4, 3, 2, 1, 0, 4, 3, 2, 1, 0, 4, 3, 2, 1, 0, 4, 3, 2, 1
   ];
+
+  const days = ['Mon', 'Wed', 'Fri'];
 
   return (
     <div className={`card ${styles.activityCard}`}>
-      <div className={styles.header}>
-        <div className={styles.title}>Daily Activity Intensity</div>
+      <div className={styles.gridContainer}>
+        <div className={styles.dayLabels}>
+          {days.map(day => <span key={day}>{day}</span>)}
+        </div>
+        <div className={styles.blocksContainer}>
+          {blocks.map((intensity, index) => (
+            <div 
+              key={index} 
+              className={styles.activityBlock}
+              style={{ backgroundColor: getBlockColor(intensity) }}
+            ></div>
+          ))}
+        </div>
+      </div>
+
+      <div className={styles.footer}>
         <div className={styles.legend}>
-          <span>LESS</span>
+          <span>Less</span>
           <div className={styles.legendBlocks}>
             <div className={styles.legendBlock} style={{ backgroundColor: getBlockColor(0) }}></div>
             <div className={styles.legendBlock} style={{ backgroundColor: getBlockColor(1) }}></div>
@@ -32,18 +50,8 @@ const ActivityIntensity = () => {
             <div className={styles.legendBlock} style={{ backgroundColor: getBlockColor(3) }}></div>
             <div className={styles.legendBlock} style={{ backgroundColor: getBlockColor(4) }}></div>
           </div>
-          <span>MORE</span>
+          <span>More</span>
         </div>
-      </div>
-
-      <div className={styles.blocksContainer}>
-        {blocks.map((intensity, index) => (
-          <div 
-            key={index} 
-            className={styles.activityBlock}
-            style={{ backgroundColor: getBlockColor(intensity) }}
-          ></div>
-        ))}
       </div>
     </div>
   );

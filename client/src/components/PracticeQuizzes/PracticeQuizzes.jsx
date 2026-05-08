@@ -1,4 +1,4 @@
-import React from 'react';
+import { useNavigate } from 'react-router-dom';
 import QuizSettings from './QuizSettings';
 import QuizProgress from './QuizProgress';
 import QuestionCard from './QuestionCard';
@@ -9,11 +9,13 @@ import AiInsightCard from './AiInsightCard';
 import styles from './PracticeQuizzes.module.css';
 
 const PracticeQuizzes = () => {
+  const navigate = useNavigate();
+
   return (
     <div className={styles.quizContainer}>
       {/* Mobile Header */}
       <div className={styles.mobileHeader}>
-        <div className={styles.headerLeft}>
+        <div className={styles.headerLeft} onClick={() => navigate('/')} style={{ cursor: 'pointer' }}>
           <span className="material-symbols-rounded">arrow_back</span>
           <h2>Practice Lab</h2>
         </div>

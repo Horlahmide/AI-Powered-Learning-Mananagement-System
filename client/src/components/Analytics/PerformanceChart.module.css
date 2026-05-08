@@ -7,14 +7,47 @@
 
 .chartHeader {
   display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-lg);
+}
+
+.headerTop {
+  display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: var(--spacing-lg);
+  width: 100%;
+}
+
+.masteryValue {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--color-on-background);
+  line-height: 1;
+}
+
+.comparison {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.trendValue {
+  color: var(--color-secondary);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.trendLabel {
+  font-size: 0.7rem;
+  color: var(--color-outline);
+  font-weight: 500;
 }
 
 .legend {
   display: flex;
   gap: var(--spacing-md);
+  margin-top: var(--spacing-md);
 }
 
 .legendItem {
@@ -38,4 +71,30 @@
   flex: 1;
   width: 100%;
   position: relative;
+}
+
+.desktopOnly {
+  display: flex;
+}
+
+.mobileOnly {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .chartCard {
+    min-height: 300px;
+  }
+
+  .desktopOnly {
+    display: none !important;
+  }
+
+  .mobileOnly {
+    display: flex;
+  }
+
+  .masteryValue {
+    font-size: 2.5rem;
+  }
 }

@@ -14,24 +14,42 @@
   gap: var(--spacing-lg);
 }
 
-.middleGrid {
-  display: grid;
-  grid-template-columns: 2fr 1fr;
-  gap: var(--spacing-lg);
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
 }
 
-.bottomGrid {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr;
-  gap: var(--spacing-lg);
+.sectionTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-on-background);
 }
 
-@media (max-width: 1200px) {
+@media (max-width: 768px) {
+  .analyticsContainer {
+    padding: var(--spacing-md);
+    gap: var(--spacing-lg);
+  }
+
   .statsGrid {
     grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
   }
-  
-  .middleGrid, .bottomGrid {
-    grid-template-columns: 1fr;
+
+  .sectionTitle {
+    font-size: 1.1rem;
+    margin-top: var(--spacing-sm);
+  }
+
+  .section {
+    gap: var(--spacing-sm);
+  }
+}
+
+/* Maintain some desktop layout if not on mobile but screen is shrinking */
+@media (min-width: 769px) and (max-width: 1200px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }

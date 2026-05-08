@@ -10,13 +10,15 @@ const StatCard = ({
   badgeBg,
   title, 
   value, 
-  progressValue 
+  progressValue,
+  comparison,
+  trend // 'up' or 'down'
 }) => {
   return (
     <div className={`card ${styles.statCard}`}>
       <div className={styles.topRow}>
         <div 
-          className={styles.iconWrapper} 
+          className={`${styles.iconWrapper} ${styles.desktopOnly}`}
           style={{ backgroundColor: iconBg, color: iconColor }}
         >
           <span className="material-symbols-rounded filled">{icon}</span>
@@ -24,7 +26,7 @@ const StatCard = ({
         
         {badgeText && (
           <div 
-            className={styles.badge} 
+            className={`${styles.badge} ${styles.desktopOnly}`}
             style={{ backgroundColor: badgeBg, color: badgeColor }}
           >
             {badgeText}
@@ -37,7 +39,7 @@ const StatCard = ({
         <div className={styles.valueRow}>
           <div className={styles.value}>{value}</div>
           {progressValue && (
-            <div className={styles.progressContainer}>
+            <div className={`${styles.progressContainer} ${styles.desktopOnly}`}>
               <div className={styles.progressBar}>
                 <div 
                   className={styles.progressFill} 
@@ -47,6 +49,11 @@ const StatCard = ({
             </div>
           )}
         </div>
+        {comparison && (
+          <div className={`${styles.comparison} ${trend === 'up' ? styles.trendUp : styles.trendDown}`}>
+            {comparison}
+          </div>
+        )}
       </div>
     </div>
   );

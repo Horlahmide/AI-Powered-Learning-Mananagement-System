@@ -123,3 +123,26 @@
 .fabBtn span {
   font-size: 24px;
 }
+
+@media (max-width: 768px) {
+  .cheatSheetCard {
+    padding: var(--spacing-lg);
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+    row-gap: var(--spacing-xl);
+  }
+
+  .fabBtn {
+    right: var(--spacing-md);
+    top: auto;
+    bottom: -24px;
+    transform: none;
+  }
+
+  .fabBtn:hover {
+    transform: scale(1.05);
+  }
+}

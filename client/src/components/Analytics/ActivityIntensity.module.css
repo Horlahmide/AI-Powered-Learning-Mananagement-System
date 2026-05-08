@@ -1,30 +1,50 @@
 .activityCard {
   display: flex;
   flex-direction: column;
-  gap: var(--spacing-lg);
+  gap: var(--spacing-md);
 }
 
-.header {
+.gridContainer {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
+  gap: var(--spacing-md);
 }
 
-.title {
-  font-size: 1rem;
-  font-weight: 600;
-  color: var(--color-on-background);
+.dayLabels {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 4px 0;
+  color: var(--color-on-surface-variant);
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+
+.blocksContainer {
+  display: grid;
+  grid-template-columns: repeat(24, 1fr);
+  grid-auto-flow: column;
+  grid-template-rows: repeat(3, 1fr);
+  gap: 4px;
+  flex: 1;
+}
+
+.activityBlock {
+  aspect-ratio: 1;
+  border-radius: 2px;
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
 }
 
 .legend {
   display: flex;
   align-items: center;
   gap: var(--spacing-sm);
-  font-size: 0.65rem;
-  font-weight: 700;
+  font-size: 0.75rem;
+  font-weight: 500;
   color: var(--color-outline);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
 }
 
 .legendBlocks {
@@ -38,19 +58,29 @@
   border-radius: 2px;
 }
 
-.blocksContainer {
-  display: flex;
-  gap: var(--spacing-sm);
-  width: 100%;
-}
+@media (max-width: 768px) {
+  .gridContainer {
+    overflow-x: auto;
+    padding-bottom: var(--spacing-sm);
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; /* Hide scrollbar for cleaner look */
+  }
+  
+  .gridContainer::-webkit-scrollbar {
+    display: none;
+  }
 
-.activityBlock {
-  flex: 1;
-  height: 60px;
-  border-radius: var(--radius-sm);
-  transition: transform 0.2s;
-}
+  .blocksContainer {
+    grid-template-columns: repeat(24, minmax(14px, 1fr));
+    gap: 4px;
+    min-width: max-content;
+  }
 
-.activityBlock:hover {
-  transform: scale(1.05);
+  .dayLabels {
+    position: sticky;
+    left: 0;
+    background: var(--color-surface);
+    padding-right: var(--spacing-sm);
+    z-index: 1;
+  }
 }

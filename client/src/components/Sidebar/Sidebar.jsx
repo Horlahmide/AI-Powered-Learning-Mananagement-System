@@ -1,13 +1,13 @@
-import React from "react";
+import { NavLink } from "react-router-dom";
 import styles from "./Sidebar.module.css";
 
 const navItems = [
-  { name: "Dashboard", icon: "grid_view" },
-  { name: "Upload Content", icon: "cloud_upload" },
-  { name: "Results Viewer", icon: "auto_awesome" },
-  { name: "Practice Quizzes", icon: "quiz" },
-  { name: "History Vault", icon: "history" },
-  { name: "Analytics", icon: "bar_chart", active: true },
+  { name: "Dashboard", icon: "grid_view", path: "/" },
+  { name: "Upload Content", icon: "cloud_upload", path: "/upload" },
+  { name: "Results Viewer", icon: "auto_awesome", path: "/results" },
+  { name: "Practice Quizzes", icon: "quiz", path: "/practice" },
+  { name: "History Vault", icon: "history", path: "/history" }, // No component yet, will go to 404
+  { name: "Analytics", icon: "bar_chart", path: "/analytics" },
 ];
 
 const Sidebar = () => {
@@ -32,14 +32,18 @@ const Sidebar = () => {
         <nav className={styles.sidebarNav}>
           <ul>
             {navItems.map((item) => (
-              <li
-                key={item.name}
-                className={`${styles.navItem} ${item.active ? styles.active : ""}`}
-              >
-                <span className={`material-symbols-rounded ${styles.icon}`}>
-                  {item.icon}
-                </span>
-                <span className={styles.label}>{item.name}</span>
+              <li key={item.name}>
+                <NavLink 
+                  to={item.path} 
+                  className={({ isActive }) => 
+                    `${styles.navItem} ${isActive ? styles.active : ""}`
+                  }
+                >
+                  <span className={`material-symbols-rounded ${styles.icon}`}>
+                    {item.icon}
+                  </span>
+                  <span className={styles.label}>{item.name}</span>
+                </NavLink>
               </li>
             ))}
           </ul>

@@ -18,61 +18,61 @@ const Analytics = () => {
           icon="schedule"
           iconBg="#c4e8e4"
           iconColor="#006a61"
-          badgeText="+12%"
-          badgeColor="#006a61"
-          badgeBg="#c4e8e4"
-          title="TOTAL TIME SPENT"
-          value="142h 30m"
+          title="Time Spent"
+          value="14h 20m"
+          comparison="+12% vs LW"
+          trend="up"
         />
         <StatCard
           icon="local_fire_department"
           iconBg="#fde68a"
           iconColor="#d97706"
-          badgeText="Record"
-          badgeColor="#d97706"
-          badgeBg="#fde68a"
-          title="STUDY STREAK"
-          value="14 Days"
+          title="Current Streak"
+          value="12 Days"
+          comparison="+2% vs LW"
+          trend="up"
         />
         <StatCard
           icon="quiz"
           iconBg="#c4e8e4"
           iconColor="#006a61"
-          badgeText="88%"
-          badgeColor="#006a61"
-          badgeBg="#c4e8e4"
-          title="AVG. QUIZ SCORE"
-          value="A- (92.4)"
+          title="Avg Quiz Score"
+          value="88%"
+          comparison="-5% vs LW"
+          trend="down"
         />
         <StatCard
           icon="check_circle"
           iconBg="#e2e8f0"
           iconColor="#111c2d"
-          title="WEEKLY GOAL"
-          value="17/20h"
-          progressValue="85%"
+          title="Weekly Goal"
+          value="75%"
+          comparison="+10% vs LW"
+          trend="up"
         />
       </div>
 
-      <div className={styles.middleGrid}>
-        <div className={styles.chartSection}>
-          <PerformanceChart />
-        </div>
-        <div className={styles.radarSection}>
-          <SubjectMastery />
-        </div>
+      <div className={styles.insightsSection}>
+        <AiInsights />
       </div>
 
-      <div className={styles.bottomGrid}>
-        <div className={styles.proficiencySection}>
-          <SubjectProficiency />
-        </div>
-        <div className={styles.insightsSection}>
-          <AiInsights />
-        </div>
+      <div className={styles.section}>
+        <h2 className={styles.sectionTitle}>Performance Mastery</h2>
+        <PerformanceChart />
       </div>
 
-      <div className={styles.activitySection}>
+      <div className={styles.section}>
+        <h2 className={styles.sectionTitle}>Subject Balance</h2>
+        <SubjectMastery />
+      </div>
+
+      <div className={styles.section}>
+        <h2 className={styles.sectionTitle}>Subject Proficiency</h2>
+        <SubjectProficiency />
+      </div>
+
+      <div className={styles.section}>
+        <h2 className={styles.sectionTitle}>Activity Intensity</h2>
         <ActivityIntensity />
       </div>
     </div>

@@ -1,75 +1,59 @@
 .insightsCard {
-  background-color: var(--color-on-surface); /* #111c2d */
-  color: var(--color-surface-container-lowest);
-  border: none;
+  background-color: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-border);
   position: relative;
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  height: 100%;
+  padding: var(--spacing-lg);
+  gap: var(--spacing-md);
+  box-shadow: var(--shadow-ambient);
+}
+
+.accentBorder {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background-color: var(--color-secondary);
 }
 
 .header {
   display: flex;
   align-items: center;
-  gap: var(--spacing-xs);
-  margin-bottom: var(--spacing-md);
-  position: relative;
-  z-index: 2;
+  gap: var(--spacing-sm);
 }
 
 .icon {
   color: var(--color-secondary);
-  font-size: 1.25rem;
+  font-size: 1.5rem;
 }
 
 .headerTitle {
-  font-size: 0.75rem;
+  font-size: 1.1rem;
   font-weight: 700;
-  color: var(--color-outline);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-.mainTitle {
-  font-size: 1.5rem;
-  font-weight: 600;
-  color: var(--color-surface-container-lowest);
-  margin-bottom: var(--spacing-md);
-  position: relative;
-  z-index: 2;
+  color: var(--color-on-background);
 }
 
 .description {
-  font-size: 0.875rem;
-  color: var(--color-outline-variant);
+  font-size: 0.95rem;
+  color: var(--color-on-surface-variant);
   line-height: 1.6;
-  margin-bottom: var(--spacing-xl);
-  position: relative;
-  z-index: 2;
-}
-
-.highlight {
-  color: var(--color-surface-container-lowest);
-  font-weight: 600;
 }
 
 .actionRow {
   display: flex;
-  gap: var(--spacing-sm);
-  position: relative;
-  z-index: 2;
+  margin-top: var(--spacing-sm);
 }
 
 .btnPrimary {
-  background-color: var(--color-secondary);
-  color: var(--color-surface-container-lowest);
-  padding: 0.75rem 1.5rem;
+  background-color: #000;
+  color: #fff;
+  padding: 12px 24px;
   border-radius: var(--radius-md);
-  font-weight: 600;
-  font-size: 0.875rem;
-  flex: 1;
+  font-weight: 700;
+  font-size: 0.95rem;
   transition: opacity 0.2s;
 }
 
@@ -77,28 +61,18 @@
   opacity: 0.9;
 }
 
-.btnSecondary {
-  background-color: rgba(255, 255, 255, 0.1);
-  color: var(--color-surface-container-lowest);
-  padding: 0.75rem;
-  border-radius: var(--radius-md);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: background-color 0.2s;
-}
+@media (max-width: 768px) {
+  .insightsCard {
+    padding: var(--spacing-lg);
+    gap: var(--spacing-md);
+  }
 
-.btnSecondary:hover {
-  background-color: rgba(255, 255, 255, 0.15);
-}
-
-.bgDecoration {
-  position: absolute;
-  right: -50px;
-  bottom: -50px;
-  width: 200px;
-  height: 200px;
-  background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 70%);
-  z-index: 1;
-  pointer-events: none;
+  .description {
+    font-size: 0.9rem;
+  }
+  
+  .btnPrimary {
+    width: 100%;
+    text-align: center;
+  }
 }

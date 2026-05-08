@@ -13,44 +13,48 @@
 
 .row {
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.rowInfo {
+  display: flex;
   justify-content: space-between;
-  gap: var(--spacing-md);
+  align-items: center;
 }
 
 .subjectName {
-  font-size: 0.75rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-on-background);
+}
+
+.percentageText {
+  font-size: 0.9rem;
   font-weight: 700;
-  color: var(--color-outline);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  width: 80px;
+  color: var(--color-on-background);
 }
 
-.blocksContainer {
-  flex: 1;
-  display: flex;
-  gap: 2px;
-  height: 24px;
+.progressBar {
+  width: 100%;
+  height: 8px;
+  background-color: var(--color-surface-container-high);
+  border-radius: var(--radius-full);
+  overflow: hidden;
 }
 
-.block {
-  flex: 1;
+.progressFill {
+  height: 100%;
+  border-radius: var(--radius-full);
 }
 
-.blocksContainer .block:first-child {
-  border-top-left-radius: 2px;
-  border-bottom-left-radius: 2px;
-}
+@media (max-width: 768px) {
+  .rowsContainer {
+    gap: var(--spacing-md);
+  }
 
-.blocksContainer .block:last-child {
-  border-top-right-radius: 2px;
-  border-bottom-right-radius: 2px;
-}
-
-.levelLabel {
-  font-size: 0.875rem;
-  font-weight: 700;
-  width: 60px;
-  text-align: right;
+  .subjectName {
+    font-size: 0.9rem;
+    font-weight: 500;
+  }
 }

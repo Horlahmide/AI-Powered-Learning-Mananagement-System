@@ -1,24 +1,19 @@
 import React from 'react';
 import styles from './SubjectProficiency.module.css';
 
-const ProficiencyRow = ({ subject, level, blocks, filledColor, emptyColor, levelColor }) => {
+const ProficiencyRow = ({ subject, percentage, color }) => {
   return (
     <div className={styles.row}>
-      <span className={styles.subjectName}>{subject}</span>
-      <div className={styles.blocksContainer}>
-        {[0, 1, 2, 3].map((index) => (
-          <div
-            key={index}
-            className={styles.block}
-            style={{
-              backgroundColor: index < blocks ? filledColor : emptyColor,
-            }}
-          ></div>
-        ))}
+      <div className={styles.rowInfo}>
+        <span className={styles.subjectName}>{subject}</span>
+        <span className={styles.percentageText}>{percentage}%</span>
       </div>
-      <span className={styles.levelLabel} style={{ color: levelColor }}>
-        {level}
-      </span>
+      <div className={styles.progressBar}>
+        <div 
+          className={styles.progressFill} 
+          style={{ width: `${percentage}%`, backgroundColor: color }}
+        ></div>
+      </div>
     </div>
   );
 };
@@ -30,36 +25,24 @@ const SubjectProficiency = () => {
       
       <div className={styles.rowsContainer}>
         <ProficiencyRow 
-          subject="MATH" 
-          level="Strong" 
-          blocks={3} 
-          filledColor="#006a61" // --color-secondary
-          emptyColor="#c4e8e4" // Lighter green
-          levelColor="#006a61"
+          subject="Mathematics" 
+          percentage={92} 
+          color="#006a61"
         />
         <ProficiencyRow 
-          subject="BIOLOGY" 
-          level="Expert" 
-          blocks={4} 
-          filledColor="#006a61"
-          emptyColor="#c4e8e4"
-          levelColor="#006a61"
+          subject="Biology" 
+          percentage={85} 
+          color="#006a61"
         />
         <ProficiencyRow 
-          subject="HISTORY" 
-          level="Weak" 
-          blocks={1} 
-          filledColor="#d97706" // Orange
-          emptyColor="#fde68a" // Lighter orange
-          levelColor="#d97706"
+          subject="History" 
+          percentage={64} 
+          color="#ba1a1a"
         />
         <ProficiencyRow 
-          subject="CHEMISTRY" 
-          level="Average" 
-          blocks={1} 
-          filledColor="#006a61"
-          emptyColor="#c4e8e4"
-          levelColor="#76777d" // --color-outline
+          subject="Chemistry" 
+          percentage={78} 
+          color="#006a61"
         />
       </div>
     </div>

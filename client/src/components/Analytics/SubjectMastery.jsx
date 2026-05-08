@@ -79,32 +79,10 @@ const SubjectMastery = () => {
 
   return (
     <div className={`card ${styles.masteryCard}`}>
-      <div className="card-title">Subject Mastery</div>
+      <div className="card-title">Subject Balance</div>
       
       <div className={styles.chartWrapper}>
         <Radar data={data} options={options} />
-      </div>
-
-      <div className={styles.barsContainer}>
-        <div className={styles.barWrapper}>
-          <div className={styles.barHeader}>
-            <span className={styles.subjectName}>Math & Analysis</span>
-            <span className={styles.subjectScore}>94%</span>
-          </div>
-          <div className={styles.progressBar}>
-            <div className={styles.progressFill} style={{ width: '94%' }}></div>
-          </div>
-        </div>
-
-        <div className={styles.barWrapper}>
-          <div className={styles.barHeader}>
-            <span className={styles.subjectName}>Physics II</span>
-            <span className={styles.subjectScore}>76%</span>
-          </div>
-          <div className={styles.progressBar}>
-            <div className={styles.progressFill} style={{ width: '76%' }}></div>
-          </div>
-        </div>
       </div>
     </div>
   );

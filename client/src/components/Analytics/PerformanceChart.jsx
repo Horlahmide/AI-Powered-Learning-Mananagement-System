@@ -92,10 +92,18 @@ const PerformanceChart = () => {
   return (
     <div className={`card ${styles.chartCard}`}>
       <div className={styles.chartHeader}>
-        <div className="card-title" style={{ marginBottom: 0 }}>
-          Performance Mastery Over Time
+        <div className={styles.headerTop}>
+          <div className="card-title" style={{ marginBottom: 0 }}>
+            Mastery Index
+          </div>
+          <div className={`${styles.comparison} ${styles.mobileOnly}`}>
+            <span className={styles.trendValue}>+4.5%</span>
+            <span className={styles.trendLabel}>Last 30 days</span>
+          </div>
         </div>
-        <div className={styles.legend}>
+        <div className={styles.masteryValue}>92%</div>
+        
+        <div className={`${styles.legend} ${styles.desktopOnly}`}>
           <div className={styles.legendItem}>
             <span className={styles.dot} style={{ backgroundColor: '#006a61' }}></span>
             MASTERY
