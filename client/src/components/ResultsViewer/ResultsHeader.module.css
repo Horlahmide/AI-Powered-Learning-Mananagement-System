@@ -52,7 +52,7 @@
 
 .btnOutline {
   border: 1px solid var(--color-border);
-  background-color: var(--color-surface);
+  background-color: var(--color-surface-container);
   color: var(--color-on-surface);
   padding: 8px 16px;
   border-radius: var(--radius-sm);
@@ -67,12 +67,12 @@
 }
 
 .btnOutline:hover {
-  background-color: var(--color-surface-container);
+  background-color: var(--color-surface-container-high);
 }
 
 .btnPrimary {
-  background-color: var(--color-on-surface);
-  color: var(--color-surface);
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
   border: none;
   padding: 8px 16px;
   border-radius: var(--radius-sm);

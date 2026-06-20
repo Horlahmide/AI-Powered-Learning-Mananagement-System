@@ -29,13 +29,13 @@
 }
 
 .danger {
-  background-color: #fff1f2;
-  border-color: #fecdd3;
+  background-color: var(--color-error-container);
+  border-color: var(--color-on-error);
 }
 
 .warning {
-  background-color: #fffbeb;
-  border-color: #fde68a;
+  background-color: var(--color-secondary-container-warning);
+  border-color: var(--color-secondary-warning);
 }
 
 .focusTopicRow {
@@ -52,13 +52,15 @@
 }
 
 .danger .topicName,
-.danger .topicScore {
-  color: #be123c;
+.danger .topicScore,
+.danger .focusRecommendation {
+  color: var(--color-on-error-container);
 }
 
 .warning .topicName,
-.warning .topicScore {
-  color: #b45309;
+.warning .topicScore,
+.warning .focusRecommendation {
+  color: var(--color-on-secondary-container-warning);
 }
 
 .topicScore {
@@ -72,14 +74,7 @@
   border-radius: var(--radius-full);
   margin-bottom: var(--spacing-sm);
   overflow: hidden;
-}
-
-.danger .focusProgressBg {
-  background-color: #fecdd3;
-}
-
-.warning .focusProgressBg {
-  background-color: #fde68a;
+  opacity: 0.9;
 }
 
 .focusProgressFill {
@@ -88,23 +83,16 @@
 }
 
 .danger .focusProgressFill {
-  background-color: #e11d48;
+  background-color: var(--color-error);
 }
 
 .warning .focusProgressFill {
-  background-color: #d97706;
+  background-color: var(--color-secondary-warning);
 }
 
 .focusRecommendation {
   font-size: 0.75rem;
-}
-
-.danger .focusRecommendation {
-  color: #f43f5e;
-}
-
-.warning .focusRecommendation {
-  color: #d97706;
+  font-weight: 500;
 }
 
 .btnOutline {

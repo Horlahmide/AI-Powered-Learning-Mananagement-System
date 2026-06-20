@@ -189,3 +189,17 @@
   color: var(--color-on-surface);
   letter-spacing: 0.02em;
 }
+
+/* Dark Theme Overrides */
+:global([data-theme="dark"]) .pill.active {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+:global([data-theme="dark"]) .toggle {
+  background-color: var(--color-primary);
+}
+
+:global([data-theme="dark"]) .timerIcon {
+  color: var(--color-primary);
+}

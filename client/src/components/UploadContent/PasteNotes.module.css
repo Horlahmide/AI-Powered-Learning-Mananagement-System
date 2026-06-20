@@ -32,7 +32,7 @@
 
 .textarea {
   flex: 1;
-  background-color: #f8fafc;
+  background-color: var(--color-surface-container);
   border: 1px solid transparent;
   border-radius: var(--radius-sm);
   padding: var(--spacing-md);
@@ -108,8 +108,8 @@
   }
 
   .pasteNotesCard {
-    background-color: #fff;
-    border: 1px solid #e2e8f0;
+    background-color: var(--color-surface-container-lowest);
+    border: 1px solid var(--color-border);
     border-radius: var(--radius-md);
     padding: var(--spacing-md);
     box-shadow: none;
@@ -129,7 +129,7 @@
   .mobileDivider {
     display: block;
     height: 1px;
-    background-color: #e2e8f0;
+    background-color: var(--color-border);
     margin-bottom: var(--spacing-md);
   }
 
@@ -138,8 +138,8 @@
   }
 
   .analyzeBtn {
-    background-color: #0d7f78; /* Teal color from mockup */
-    color: #fff;
+    background-color: var(--color-secondary);
+    color: var(--color-on-secondary);
     border-radius: var(--radius-md);
     padding: 12px 20px;
     font-size: 0.9rem;

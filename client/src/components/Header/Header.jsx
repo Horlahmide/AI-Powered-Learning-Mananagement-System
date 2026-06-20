@@ -1,3 +1,4 @@
+import { useState, useEffect } from "react";
 import styles from "./Header.module.css";
 
 const Header = ({
@@ -5,6 +6,17 @@ const Header = ({
   showAvatar = true,
   onMenuToggle,
 }) => {
+  const [theme, setTheme] = useState(localStorage.getItem("theme") || "light");
+
+  useEffect(() => {
+    document.documentElement.setAttribute("data-theme", theme);
+    localStorage.setItem("theme", theme);
+  }, [theme]);
+
+  const toggleTheme = () => {
+    setTheme(prev => prev === "light" ? "dark" : "light");
+  };
+
   return (
     <header className={styles.header}>
       <div className={styles.mobileLeft}>
@@ -25,8 +37,13 @@ const Header = ({
         <button className={styles.iconBtn}>
           <span className="material-symbols-rounded filled">notifications</span>
         </button>
-        <button className={`${styles.iconBtn} ${styles.hideOnMobile}`}>
-          <span className="material-symbols-rounded filled">dark_mode</span>
+        <button 
+          className={`${styles.iconBtn} ${styles.hideOnMobile}`}
+          onClick={toggleTheme}
+        >
+          <span className="material-symbols-rounded filled">
+            {theme === "light" ? "dark_mode" : "light_mode"}
+          </span>
         </button>
         <button className={`${styles.btnUpgrade} ${styles.hideOnMobile}`}>
           Upgrade

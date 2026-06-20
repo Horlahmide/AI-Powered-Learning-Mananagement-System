@@ -96,7 +96,7 @@
 
 @media (max-width: 768px) {
   .navCard {
-    background-color: #fff;
+    background-color: var(--color-surface-container-lowest);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-md);
   }
@@ -132,4 +132,17 @@
   .grid {
     grid-template-columns: repeat(8, 1fr); /* More columns on mobile as they are smaller */
   }
+}
+
+/* Dark Theme Overrides */
+:global([data-theme="dark"]) .answered {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  border-color: var(--color-primary);
+}
+
+:global([data-theme="dark"]) .current {
+  background-color: var(--color-surface-container-high);
+  color: var(--color-primary);
+  border-color: var(--color-primary);
 }

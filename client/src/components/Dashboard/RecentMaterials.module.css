@@ -63,11 +63,6 @@
   margin-bottom: 2px;
 }
 
-.materialInfo p {
-  font-size: 0.8rem;
-  color: var(--color-outline);
-}
-
 .materialStatus {
   font-size: 0.7rem;
   font-weight: 600;
@@ -77,13 +72,14 @@
 }
 
 .processing {
-  background-color: #fef3c7;
-  color: #b45309;
+  background-color: var(--color-secondary-container);
+  color: var(--color-on-secondary-container);
+  opacity: 0.8;
 }
 
 .ready {
-  background-color: var(--color-secondary-container);
-  color: var(--color-on-secondary-container);
+  background-color: var(--color-tertiary-container);
+  color: var(--color-on-tertiary-container);
 }
 
 /* --- Mobile Layout --- */

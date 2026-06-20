@@ -5,11 +5,14 @@
   --color-surface-bright: #f9f9ff;
   --color-surface-container-lowest: #ffffff;
   --color-surface-container-low: #f0f3ff;
-  --color-surface-container: #e7eeff;
+  --color-surface-container: #ffffff;
+  --color-surface-container-2: #f0f3ff;
   --color-surface-container-high: #dee8ff;
   --color-surface-container-highest: #d8e3fb;
   --color-on-surface: #111c2d;
+  --color-on-surface-2: #ffffff;
   --color-on-surface-variant: #45464d;
+  --color-on-surface-variant-2: #cbd5e1;
   --color-inverse-surface: #263143;
   --color-inverse-on-surface: #ecf1ff;
   --color-outline: #76777d;
@@ -21,17 +24,18 @@
   --color-on-primary-container: #7c839b;
   --color-inverse-primary: #bec6e0;
   --color-secondary: #006a61;
+  --color-secondary-warning: #ffeda5;
   --color-on-secondary: #ffffff;
-  --color-secondary-container: #86f2e4;
-  --color-on-secondary-container: #006f66;
-  --color-tertiary: #000000;
-  --color-on-tertiary: #ffffff;
-  --color-tertiary-container: #2f1500;
-  --color-on-tertiary-container: #c76c00;
-  --color-error: #ba1a1a;
-  --color-on-error: #ffffff;
-  --color-error-container: #ffdad6;
-  --color-on-error-container: #93000a;
+  --color-secondary-container: #ccfbf1;
+  --color-secondary-container-warning: #fffdf5;
+  --color-on-secondary-container: #0d9488;
+  --color-on-secondary-container-warning: #f59e0b;
+  --color-tertiary-container: #fef3c7;
+  --color-on-tertiary-container: #d97706;
+  --color-error-container: #fff1f2;
+  --color-on-error-container: #be123c;
+  --color-on-error: #fcbdbd;
+  --color-error: #fc2424;
 
   --color-background: #f9f9ff;
   --color-on-background: #111c2d;
@@ -43,6 +47,8 @@
   --color-chart-active: #86f2e4;
   --color-chart-inactive: #f0f3ff;
   --color-border: #e2e8f0;
+  --color-branded-container: #111c2d;
+  --color-on-branded-container: #ffffff;
 
   /* Typography */
   --font-family-sans: "Inter", sans-serif;
@@ -70,6 +76,64 @@
     0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
 }
 
+:root[data-theme="dark"] {
+  /* Lumina Learning Dark Theme */
+  --color-surface: #0e1511;
+  --color-surface-dim: #09100c;
+  --color-surface-bright: #161d19;
+  --color-surface-container-lowest: #09100c;
+  --color-surface-container-low: #161d19;
+  --color-surface-container: #161d19;
+  --color-surface-container-2: #161d19;
+  --color-surface-container-high: #242c27;
+  --color-surface-container-highest: #3c4a42;
+  --color-on-surface: #dde4dd;
+  --color-on-surface: #dde4dd;
+  --color-on-surface-variant: #bbcabf;
+  --color-on-surface-variant-2: #bbcabf;
+  --color-inverse-surface: #f9f9ff;
+  --color-inverse-on-surface: #111c2d;
+  --color-outline: #3c4a42;
+  --color-outline-variant: #3c4a42;
+  --color-surface-tint: #4ede93;
+  --color-primary: #4ede93;
+  --color-on-primary: #003824;
+  --color-primary-container: #161d19;
+  --color-on-primary-container: #4ede93;
+  --color-inverse-primary: #4ede93;
+  --color-secondary: #f59e0b;
+  --color-secondary-warning: #f59e0b;
+  --color-on-secondary: #000000;
+  --color-secondary-container-warning: #2f1500;
+  /* --color-on-secondary-container: #f59e0b; */
+  --color-on-secondary-container-warnings: #f59e0b;
+  --color-tertiary: #4ede93;
+  --color-on-tertiary: #003824;
+  --color-tertiary-container: #09100c;
+  --color-on-tertiary-container: #4ede93;
+  --color-error: #ffb4ab;
+  --color-on-error: #690005;
+  --color-error-container: #321a18;
+  --color-on-error-container: #ffdad6;
+
+  --color-background: #0e1511;
+  --color-on-background: #dde4dd;
+  --color-surface-variant: #161d19;
+
+  --color-success: #4ede93;
+  --color-warning: #f59e0b;
+  --color-chart-active: #4ede93;
+  --color-chart-inactive: #242c27;
+  --color-border: #3c4a42;
+  --color-branded-container: #161d19;
+  --color-on-branded-container: #ffffff;
+
+  --shadow-ambient:
+    0 4px 6px -1px rgb(0 0 0 / 0.5), 0 2px 4px -2px rgb(0 0 0 / 0.5);
+  --shadow-overlay:
+    0 10px 15px -3px rgb(0 0 0 / 0.8), 0 4px 6px -4px rgb(0 0 0 / 0.8);
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -83,6 +147,20 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   line-height: 1.6;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+input,
+textarea {
+  color: var(--color-on-surface);
+  font-family: inherit;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--color-outline);
 }
 
 h1,

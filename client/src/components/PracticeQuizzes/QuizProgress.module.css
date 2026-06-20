@@ -121,12 +121,12 @@
   }
 
   .mobileProgressBarFill {
-    background-color: #d8e5ff; /* Lighter blue for mobile progress bar based on mockup */
+    background-color: var(--color-surface-container-high);
   }
 
   .progressBarBg {
     height: 8px; /* Slightly thicker on mobile */
-    background-color: #e2e8f0;
+    background-color: var(--color-outline-variant);
     margin-bottom: var(--spacing-lg);
   }
 
@@ -141,7 +141,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #fff;
+    background-color: var(--color-surface-container-lowest);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-md);
     padding: var(--spacing-sm) var(--spacing-md);
@@ -174,4 +174,17 @@
     height: 24px;
     background-color: var(--color-border);
   }
+}
+
+/* Dark Theme Overrides */
+:global([data-theme="dark"]) .leftAccent {
+  background-color: var(--color-primary);
+}
+
+:global([data-theme="dark"]) .progressBarFill {
+  background-color: var(--color-primary);
+}
+
+:global([data-theme="dark"]) .checkIcon {
+  color: var(--color-primary);
 }

@@ -33,7 +33,7 @@
 
 .progressBarBg {
   height: 4px;
-  background-color: #e2e8f0;
+  background-color: var(--color-outline-variant);
   border-radius: var(--radius-full);
   margin-bottom: var(--spacing-md);
   overflow: hidden;

@@ -92,3 +92,9 @@
 .fabBtn span {
   font-size: 20px;
 }
+
+/* Dark Theme Overrides */
+:global([data-theme="dark"]) .fabBtn {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}

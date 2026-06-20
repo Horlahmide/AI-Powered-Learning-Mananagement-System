@@ -1,0 +1,244 @@
+.vaultContainer {
+  --vault-teal: #006a61;
+  --vault-orange: #d97706;
+  --vault-green: #10b981;
+  --vault-gray: #475569;
+  
+  --vault-badge-new-bg: #c4e8e4;
+  --vault-badge-new-color: #006a61;
+  --vault-badge-storage-bg: #ffedd5;
+  --vault-badge-storage-color: #d97706;
+
+  padding: var(--spacing-xl) var(--spacing-xxl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+  margin: 0 auto;
+  width: 100%;
+  position: relative;
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-on-background);
+  margin-bottom: var(--spacing-xs);
+}
+
+.subtitle {
+  color: var(--color-outline);
+  font-size: 1rem;
+}
+
+.badges {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.badge {
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.badgeNew {
+  background-color: var(--vault-badge-new-bg);
+  color: var(--vault-badge-new-color);
+}
+
+.badgeStorage {
+  background-color: var(--vault-badge-storage-bg);
+  color: var(--vault-badge-storage-color);
+}
+
+.filterBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-sm);
+  background-color: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.filtersLeft {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.filterDropdown {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: 8px 16px;
+  background-color: var(--color-surface-container-low);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-on-surface);
+  font-weight: 600;
+  font-size: 0.875rem;
+  transition: all 0.2s;
+}
+
+.filterDropdown:hover {
+  background-color: var(--color-surface-container-high);
+}
+
+.viewToggles {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  background-color: var(--color-surface-container-low);
+  border-radius: var(--radius-md);
+}
+
+.viewBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  color: var(--color-outline);
+  transition: all 0.2s;
+}
+
+.activeView {
+  background-color: var(--color-surface-container-lowest);
+  color: var(--color-on-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-xl);
+  padding-bottom: var(--spacing-xxl);
+}
+
+.loadMoreBtn {
+  padding: 12px 32px;
+  background-color: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-on-background);
+  font-weight: 700;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.2s;
+}
+
+.loadMoreBtn:hover {
+  background-color: var(--color-surface-container-lowest);
+  transform: translateY(-1px);
+}
+
+.statsText {
+  font-size: 0.875rem;
+  color: var(--color-outline);
+}
+
+.fab {
+  position: fixed;
+  right: var(--spacing-xxl);
+  bottom: var(--spacing-xxl);
+  width: 56px;
+  height: 56px;
+  border-radius: 28px;
+  background-color: var(--color-on-background);
+  color: var(--color-background);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-lg);
+  transition: all 0.2s;
+  z-index: 100;
+}
+
+.fab:hover {
+  transform: scale(1.1);
+  background-color: #1e293b;
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .vaultContainer {
+    padding: var(--spacing-md);
+    gap: var(--spacing-lg);
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+
+  .filterBar {
+    flex-direction: column;
+    gap: var(--spacing-md);
+    align-items: stretch;
+  }
+
+  .filtersLeft {
+    flex-direction: column;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+
+  .fab {
+    right: var(--spacing-md);
+    bottom: var(--spacing-md);
+    width: 48px;
+    height: 48px;
+  }
+}
+
+/* Dark Theme Overrides */
+:global([data-theme="dark"]) .vaultContainer {
+  /* Vibrant versions of the accent colors for dark mode */
+  --vault-teal: #34d399; /* Bright teal/cyan */
+  --vault-orange: #fbbf24; /* Bright orange/yellow */
+  --vault-green: #4ade80; /* Bright green */
+  --vault-gray: #94a3b8; /* Light gray */
+
+  /* Badges use container tokens in dark mode */
+  --vault-badge-new-bg: var(--color-secondary-container);
+  --vault-badge-new-color: var(--color-on-secondary-container);
+  --vault-badge-storage-bg: rgba(251, 191, 36, 0.2);
+  --vault-badge-storage-color: #fbbf24;
+}
+
+:global([data-theme="dark"]) .activeView {
+  background-color: var(--color-surface-container-high);
+}
+
+:global([data-theme="dark"]) .fab {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}

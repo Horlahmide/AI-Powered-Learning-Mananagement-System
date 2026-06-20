@@ -228,7 +228,7 @@
   .questionCard {
     border: none;
     box-shadow: none;
-    background-color: #fff;
+    background-color: var(--color-surface-container-lowest);
     border-radius: var(--radius-lg);
     overflow: hidden;
     padding: 0;
@@ -255,8 +255,8 @@
   }
 
   .topicBadge {
-    background-color: #e0e7ff;
-    color: #4338ca;
+    background-color: var(--color-secondary-container);
+    color: var(--color-on-secondary-container);
     border-radius: var(--radius-sm);
     padding: 4px 8px;
     font-size: 0.65rem;
@@ -275,7 +275,7 @@
 
   .optionItem.selected {
     background-color: #f1f5f9;
-    border-color: #000;
+    border-color: var(--color-on-surface);
   }
 
   .selectedLetter {
@@ -285,4 +285,26 @@
   .selected .optionText {
     font-weight: 600;
   }
+}
+
+/* Dark Theme Overrides */
+:global([data-theme="dark"]) .optionItem.selected {
+  border-color: var(--color-primary);
+  background-color: var(--color-surface-container-high);
+}
+
+:global([data-theme="dark"]) .selectedLetter {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+:global([data-theme="dark"]) .submitBtn {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+:global([data-theme="dark"]) .topicBadge {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
 }

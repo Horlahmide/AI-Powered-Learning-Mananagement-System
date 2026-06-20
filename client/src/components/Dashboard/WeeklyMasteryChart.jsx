@@ -19,6 +19,23 @@ ChartJS.register(
 );
 
 const WeeklyMasteryChart = () => {
+  const [colors, setColors] = React.useState({
+    active: '#86f2e4',
+    inactive: '#f0f3ff',
+    text: '#76777d',
+    tooltip: '#111c2d'
+  });
+
+  React.useEffect(() => {
+    const style = getComputedStyle(document.documentElement);
+    setColors({
+      active: style.getPropertyValue('--color-chart-active').trim() || '#86f2e4',
+      inactive: style.getPropertyValue('--color-chart-inactive').trim() || '#f0f3ff',
+      text: style.getPropertyValue('--color-outline').trim() || '#76777d',
+      tooltip: style.getPropertyValue('--color-on-surface').trim() || '#111c2d'
+    });
+  }, []);
+
   const options = {
     responsive: true,
     maintainAspectRatio: false,
@@ -27,7 +44,7 @@ const WeeklyMasteryChart = () => {
         display: false,
       },
       tooltip: {
-        backgroundColor: '#111c2d',
+        backgroundColor: colors.tooltip,
         padding: 8,
         displayColors: false,
         callbacks: {
@@ -39,7 +56,7 @@ const WeeklyMasteryChart = () => {
     scales: {
       x: {
         grid: { display: false, drawBorder: false },
-        ticks: { color: '#76777d', font: { family: 'Inter', size: 10 } },
+        ticks: { color: colors.text, font: { family: 'Inter', size: 10 } },
         border: { display: false }
       },
       y: {
@@ -60,9 +77,9 @@ const WeeklyMasteryChart = () => {
         data: [45, 60, 85, 55, 65, 45, 50],
         backgroundColor: (context) => {
           const index = context.dataIndex;
-          return index === 2 ? '#86f2e4' : '#f0f3ff';
+          return index === 2 ? colors.active : colors.inactive;
         },
-        hoverBackgroundColor: '#86f2e4',
+        hoverBackgroundColor: colors.active,
       },
     ],
   };

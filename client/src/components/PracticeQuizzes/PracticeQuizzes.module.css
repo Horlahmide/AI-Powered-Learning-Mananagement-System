@@ -115,11 +115,17 @@
     align-items: center;
     justify-content: center;
     gap: var(--spacing-xs);
-    background-color: #000;
-    color: #fff;
+    background-color: var(--color-on-surface);
+    color: var(--color-surface);
     border-radius: var(--radius-md);
     padding: 12px;
     font-weight: 600;
     font-size: 0.95rem;
   }
+}
+
+/* Dark Theme Overrides */
+:global([data-theme="dark"]) .mobileSubmitBtn {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
 }

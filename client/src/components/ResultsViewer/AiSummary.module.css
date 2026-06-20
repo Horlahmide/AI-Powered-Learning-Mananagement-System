@@ -22,8 +22,8 @@
 }
 
 .iconWrapper {
-  background-color: #ecfdf5;
-  color: #10b981;
+  background-color: var(--color-secondary-container);
+  color: var(--color-on-secondary-container);
   width: 28px;
   height: 28px;
   border-radius: var(--radius-xs);
@@ -49,8 +49,8 @@
 }
 
 .content strong {
-  color: var(--color-on-surface);
-  background-color: #f1f5f9;
+  color: var(--color-primary);
+  background-color: var(--color-surface-container);
   padding: 2px 6px;
   border-radius: var(--radius-sm);
   font-weight: 600;

@@ -52,3 +52,21 @@
   background-color: var(--color-secondary-container);
   color: var(--color-on-secondary-container);
 }
+
+/* Dark Theme Overrides */
+:global([data-theme="dark"]) .correctLabel {
+  color: var(--color-primary);
+}
+
+:global([data-theme="dark"]) .iconWrapper {
+  background-color: var(--color-primary-container);
+}
+
+:global([data-theme="dark"]) .iconWrapper span {
+  color: var(--color-primary);
+}
+
+:global([data-theme="dark"]) .tag {
+  background-color: var(--color-primary-container);
+  color: var(--color-primary);
+}

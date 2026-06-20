@@ -5,7 +5,7 @@
   gap: var(--spacing-md);
   position: relative;
   overflow: hidden;
-  background-color: var(--color-surface);
+  background-color: var(--color-surface-container-high);
 }
 
 .leftIndicator {
@@ -19,7 +19,7 @@
 }
 
 .iconWrapper {
-  background-color: #f1f5f9;
+  background-color: var(--color-surface-container);
   color: var(--color-on-surface-variant);
   width: 28px;
   height: 28px;

@@ -133,8 +133,8 @@
     align-items: center;
     justify-content: center;
     gap: var(--spacing-sm);
-    background-color: #000;
-    color: #fff;
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
     border-radius: var(--radius-md);
     padding: 14px;
     font-weight: 700;
@@ -150,7 +150,7 @@
     justify-content: center;
     border: 1px solid var(--color-border);
     border-radius: var(--radius-md);
-    background-color: #fff;
+    background-color: var(--color-surface-container);
     color: var(--color-on-surface);
   }
 }

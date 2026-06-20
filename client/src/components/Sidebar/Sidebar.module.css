@@ -25,7 +25,7 @@
 }
 
 .logoBox {
-  background-color: var(--color-on-surface);
+  background-color: var(--color-primary);
   border-radius: var(--radius-sm);
   width: 32px;
   height: 32px;
@@ -36,6 +36,7 @@
 
 .logoBox .material-symbols-rounded {
   font-size: 20px;
+  color: var(--color-on-primary);
 }
 
 .logoText h2 {
@@ -44,6 +45,7 @@
   margin: 0;
   line-height: 1.1;
   letter-spacing: -0.02em;
+  color: var(--color-on-surface);
 }
 
 .menuSection {
@@ -96,12 +98,12 @@
 
 .active {
   background-color: var(--color-surface-container-lowest);
-  color: var(--color-on-surface);
+  color: var(--color-primary);
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
 }
 
 .active .icon {
-  color: var(--color-on-surface);
+  color: var(--color-primary);
 }
 
 .active::before {
@@ -111,7 +113,7 @@
   top: 15%;
   bottom: 15%;
   width: 3px;
-  background-color: var(--color-on-surface);
+  background-color: var(--color-primary);
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
 }
 
@@ -124,11 +126,11 @@
 }
 
 .btnPrimary {
-  background-color: var(--color-on-surface);
-  color: var(--color-surface);
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
   padding: 12px 16px;
   border-radius: var(--radius-sm);
-  font-weight: 500;
+  font-weight: 700;
   display: flex;
   align-items: center;
   justify-content: center;

@@ -9,8 +9,7 @@ const recentUploads = [
     date: '2m ago',
     size: '2.4 MB',
     icon: 'description',
-    iconBg: '#e0e7ff', // light blue
-    iconColor: '#312e81'
+    iconClass: 'iconDoc'
   },
   {
     name: 'Lecture Notes - Macroec...',
@@ -19,8 +18,7 @@ const recentUploads = [
     date: '1h ago',
     size: '1.2k words',
     icon: 'notes',
-    iconBg: '#ffedd5', // light orange
-    iconColor: '#9a3412'
+    iconClass: 'iconText'
   },
   {
     name: 'customer_churn_datase...',
@@ -29,8 +27,7 @@ const recentUploads = [
     date: '3h ago',
     size: '15.8 MB',
     icon: 'table_view',
-    iconBg: '#ccfbf1', // light teal
-    iconColor: '#115e59'
+    iconClass: 'iconDataset'
   }
 ];
 
@@ -79,7 +76,8 @@ const RecentUploadsTable = () => {
       <div className={styles.mobileCardsList}>
         {recentUploads.map((file, index) => (
           <div className={styles.mobileCard} key={`mobile-${index}`}>
-            <div className={styles.mobileIconWrapper} style={{ backgroundColor: file.iconBg, color: file.iconColor }}>
+            <div className={`${styles.mobileIconWrapper} ${styles[file.iconClass]}`}>
+
               <span className="material-symbols-rounded filled">{file.icon}</span>
             </div>
             <div className={styles.mobileCardContent}>

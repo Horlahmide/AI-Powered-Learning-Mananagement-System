@@ -1,6 +1,6 @@
 .darkCard {
   background-color: var(--color-primary-container);
-  color: var(--color-on-primary);
+  color: var(--color-on-surface);
   border: none;
   position: relative;
   overflow: hidden;
@@ -15,7 +15,7 @@
 }
 
 .icon {
-  color: var(--color-inverse-primary);
+  color: #89F4E6;
   font-size: 18px;
 }
 
@@ -23,7 +23,15 @@
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.05em;
-  color: var(--color-outline-variant);
+  color: #94A3B8;
+}
+
+:global([data-theme="dark"]) .icon {
+  color: var(--color-primary);
+}
+
+:global([data-theme="dark"]) .title {
+  color: var(--color-on-surface-variant);
 }
 
 .darkCard h2 {
@@ -33,12 +41,13 @@
   letter-spacing: -0.01em;
   position: relative;
   z-index: 2;
+  color: var(--color-on-surface-2);
 }
 
 .darkCard p {
   font-size: 0.95rem;
   line-height: 1.6;
-  color: rgba(255, 255, 255, 0.85);
+  color: var(--color-on-surface-variant-2);
   position: relative;
   z-index: 2;
 }
@@ -51,8 +60,8 @@
   height: 150px;
   background-image: repeating-radial-gradient(
     circle at bottom right,
-    rgba(255,255,255,0.05) 0,
-    rgba(255,255,255,0.05) 10px,
+    rgba(255, 255, 255, 0.05) 0,
+    rgba(255, 255, 255, 0.05) 10px,
     transparent 10px,
     transparent 20px
   );

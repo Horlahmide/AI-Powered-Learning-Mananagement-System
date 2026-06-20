@@ -59,8 +59,8 @@
 }
 
 .btnUpgrade {
-  background: black;
-  color: white;
+  background-color: var(--color-secondary);
+  color: var(--color-on-secondary);
   padding: 8px 24px;
   border-radius: var(--radius-sm);
   font-weight: 700;
@@ -70,7 +70,7 @@
 }
 
 .btnUpgrade:hover {
-  background-color: #1a1a1a;
+  opacity: 0.9;
 }
 
 .avatar {

@@ -9,6 +9,7 @@ const Analytics = lazy(() => import("./components/Analytics/Analytics"));
 const PracticeQuizzes = lazy(() => import("./components/PracticeQuizzes/PracticeQuizzes"));
 const UploadContent = lazy(() => import("./components/UploadContent/UploadContent"));
 const ResultsViewer = lazy(() => import("./components/ResultsViewer/ResultsViewer"));
+const HistoryVault = lazy(() => import("./components/HistoryVault/HistoryVault"));
 const NotFound = lazy(() => import("./components/Layout/NotFound"));
 
 // Professional loading fallback
@@ -51,6 +52,7 @@ function App() {
           <Route path="/results" element={<ResultsViewer />} />
           <Route path="/practice" element={<PracticeQuizzes />} />
           <Route path="/analytics" element={<Analytics />} />
+          <Route path="/history" element={<HistoryVault />} />
           
           {/* Professional 404 Handling */}
           <Route path="*" element={<NotFound />} />
